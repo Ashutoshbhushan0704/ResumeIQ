@@ -1,8 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  experimental: {
-    serverComponentsExternalPackages: ['pdf-parse'],
-  },
+  // Next 15/16 moved this out of experimental.
+  serverExternalPackages: ['pdf-parse'],
 };
 
 module.exports = nextConfig;
